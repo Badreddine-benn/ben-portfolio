@@ -1,3 +1,22 @@
-/* You can add global styles to this file, and also import other style files */
-
+/* Global styles and Material theme */
+@import "@angular/material/prebuilt-themes/indigo-pink.css";
 @import "tailwindcss";
+
+html, body {
+	height: 100%;
+}
+
+body {
+	min-height: 100vh;
+	margin: 0;
+	font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	background: linear-gradient(135deg, #eef6ff 0%, #fff8ec 100%);
+	color: #0f172a;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* make mat-toolbar visible and slightly elevated */
+mat-toolbar.app-toolbar {
+	box-shadow: 0 2px 8px rgba(11,35,60,0.08);
+}
